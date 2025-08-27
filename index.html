@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>성심당</title>
+       <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+      <script src="js/gotop.js"></script>
+
+    <!-- Swiper JS -->
+
+</head>
+
+<body>
+    <header>
+        <nav class="logoback">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/LOGO/top_logo.svg" alt="logo">
+                </a>
+            </div>
+            <div class="shop">
+                <div><a href="#">인재채용</a></div>
+                <a href="#"><img src="images/shopping.svg"  alt="">성심당 쇼핑몰</a>
+            </div>
+        </nav>
+        <nav>
+            <ul class="menu" >
+
+                <li><a href="#">ABOUT US</a>
+                    <span></span>
+                    <ul>
+                        <li><a href="#">회사소개</a></li>
+                        <li><a href="#">현역</a></li>
+                        <li><a href="#">Cl</a></li>
+                        <li><a href="#">성심당 이야기</a></li>
+                        <li><a href="#">재무제표</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">OUR WAY</a>
+                    <span></span>
+                    <ul>
+                        <li><a href="#">EoC(모두를 위한 경제)</a></li>
+                        <li><a href="#">무지개 프로젝트</a></li>
+                        <li><a href="#">에코성심 프로젝트</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">BRAND</a>
+                <span></span></li>
+
+                <li><a href="#">MEDIA HUB</a>
+                    <span></span>
+                    <ul>
+                        <li><a href="#">성심당 미디어</a></li>
+                        <li><a href="#">커뮤니티</a></li>
+                        <li><a href="#">공지사항</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">PRODUCT</a>
+                    <span></span>
+                    <ul>
+                        <li><a href="#">PRODUCT</a></li>
+                        <li><a href="#">제품별 성분표시</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+            <!-- Swiper -->
+            <div class="slideback">
+                <div class="swiper slide">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="images/slide/breads.jpg" alt="img">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/slide/1956.jpg" alt="img">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+                <div class="sw-next"></div>
+                <div class="sw-prev"></div>
+            </div>
+
+            <!-- Initialize Swiper -->
+            <script>
+                var swiper1 = new Swiper(".slide", {
+                    loop: true,
+                    autoplay: {
+                        delay: 3000,
+                    },
+                    navigation: {
+                        nextE1: "sw-next",
+                        prevE1: "sw-prev",
+                    },
+                    pagination: {
+                        el: ".swiper-pagination",
+                        clickable: true,
+                    },
+                });
+            </script>
+
+
+
+
+
+
+
+            <section class="daejeonculture">
+                <div class="inner">
+                    <div data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300"
+                        data-aos-offset="0">
+                        <img src="images/BANNER/house.png" alt="img">
+                    </div>
+                    <div class="dajeontext">
+                        <h2>
+                            <span data-aos="fade-up">성</span>
+                            <span data-aos="fade-up" data-aos-delay="300">심</span>
+                            <span data-aos="fade-up" data-aos-delay="400">당</span>
+                            <span data-aos="fade-up" data-aos-delay="500">은</span> 
+                            <span data-aos="fade-up" data-aos-delay="600">대</span>
+                            <span data-aos="fade-up" data-aos-delay="700">전</span>
+                            <span data-aos="fade-up" data-aos-delay="800">의</span>
+                            <span data-aos="fade-up" data-aos-delay="900">문</span>
+                            <span data-aos="fade-up" data-aos-delay="1000">화</span>
+                            <span data-aos="fade-up" data-aos-delay="1200">입</span>
+                            <span data-aos="fade-up" data-aos-delay="1300">니</span>
+                            <span data-aos="fade-up" data-aos-delay="1400">다.</span>
+                        </h2>
+                        <p>1956년, 대전역 앞 작은 찐빵집에서 시작된 성심당은<br>
+                            대전시민의 자부심과 사랑으로 성장하여 대전을 대표하는
+                            향토기업이 되었습니다.</p>
+                        <p>우리는 가톨릭 정신을 바탕으로 지역 사회에 봉사하는 가치 있는 기업이 되며,<br>
+                            '맛있는 빵, 경이로운 빵, 생명의 빵' 을 통해 '사랑의 문화' 를 이루어 가겠습니다.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="ryebread" >
+                <div data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
+                    <h1>"모든 이가 다 좋게 여기는 일을 하도록 하십시오"</h1>
+                </div>
+            </div>
+
+
+            <!-- Swiper -->
+            <div class="signatureback">
+                <div class="text">
+                  <div class="texthidden">
+                        <div data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
+                            <h1><span style="font-weight: 400;">성심당</span> 명예의 전당</h1>
+                        </div>
+                  </div>
+                    <P>SUNGSIMDANG SIGNATURE</P>
+                </div>
+                <div class="swiper signature ">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/soboro.jpg" alt="">
+                            <h3>튀김소보로</h3>
+                            <p>1980년에 탄생한 소보로, 앙금빵, 도넛의 3단 합체빵 성심당 NO.1</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/bomunsan.jpg" alt="">
+                            <h3>보문산메아리</h3>
+                            <p>촉촉한 페스츄리가 돌돌 말려 보문산의 메아리가 된 대전 시민을 위한 빵</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/daejeon.jpg" alt="">
+                            <h3>대전부르스만주</h3>
+                            <p>밤.황남.검은깨.유자.호박.고구마의 6가지 재료를 손수 빚어 정성을 전하는 귀한 선물</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/jeonbyeong.jpg" alt="">
+                            <h3>대전부르스전병</h3>
+                            <p>전통방식 그대로 한 장 한 장 구워내 고소함을 가득 담고 있는 진솔한 옛맛전병</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/yakgwa.jpg" alt="">
+                            <h3>대전부르스약과</h3>
+                            <p>올곧은 재료, 깨끗한 기름으로</p>
+                            <p>달지 않고 촉촉한 맛이 일품인 수제약과</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/ricecake.jpg" alt="">
+                            <h3>대전부르스떡</h3>
+                            <p>100% 국산 통팥 국산 찹쌀에 호두를 듬뿍 넣어</p>
+                            <p>성심당의 마음을 담은 대전부르스 떡</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/gold.jpg" alt="">
+                            <h3>순도 99.99</h3>
+                            <p>한국조폐공사 X 성심당이 순금의 고귀함과</p>
+                            <p>향토기업 성심당의 순정을 담은 피낭시에</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/rollcake.jpg" alt="">
+                            <h3>순수롤</h3>
+                            <p>부드러운 카스테라와 순우유 생크림의 클래식한 조화. 성심당 케익부띠끄 시그니쳐</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/mardelen.jpg" alt="">
+                            <h3>순수마들렌</h3>
+                            <p>우유 듬뿍. 콩 두알의 매력에 순수함까지 담아</p>
+                            <p>보들보들한 모든이의 간식 </p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/cake.jpg" alt="">
+                            <h3>딸기밭과수원길</h3>
+                            <p>시트사이 가득한 생딸기와 100% 순우유 생크림으로 만든 케익부띠끄 오리지널 인기 케이크</p>
+
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/tong.jpg" alt="">
+                            <h3>맷돌로갈은통밀빵</h3>
+                            <p>통밀을 직접 갈아 유기농 밀가루와 섞고</p>
+                            <p>고소한 호두를 듬뿍 넣은 건강한 통밀빵</p>
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="images/SIGNATURE/baguette.jpg" alt="">
+                            <h3>명란바게트</h3>
+                            <p>한국 최고의 명장이 만든 덕화명란을 가득 채운 빠삭한 바게트</p>
+                        </div>
+                    </div>
+                    <div class="sw-next"></div>
+                    <div class="sw-prev"></div>
+                </div>
+
+            </div>
+            <!-- Initialize Swiper -->
+            <script>
+                var swiper2 = new Swiper(".signature", {
+                    spaceBetween: 40,
+                    slidesPerView: '4',
+                    autoplay: {
+                        dealy: 2500,
+                    },
+                    loop: true,
+                    loopAdditionalSlides: 1,
+                    effect: 'slide',
+
+                    navigation: {
+                        nextE1: "sw-next",
+                        prevE1: "sw-prev",
+                    },
+                    freeMode: true,
+                });
+            </script>
+
+
+
+            <section class="media">
+                <div class="inner">
+                    <div class="text">
+                        <div class="texthidden">
+                            <div data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
+                                <h1 class="txt"><span style="font-weight: 400;">성심당</span>  MEDIA</h1>
+                            </div>
+                        </div>
+                        <p>SUNGSIMDANG MEDIA</p>
+                        <button>더보기</button>
+                    </div>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <div class="imgdummy"><img src="images/MEDIA/cultural_center.jpg" alt=""></div>
+                                <h3>성심당문화원</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgdummy"><img src="images/MEDIA/book.jpg" alt=""></div>
+                                <h3>우리가 사랑한 빵집 성심당</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgdummy"><img src="images/MEDIA/chef.jpg" alt=""></div>
+                                <h3>성심당 창업 60주년 기념 전시</h3>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="familybrand">
+                <div class="inner">
+                    <div class="text">
+                       <div class="texthidden">
+                            <div data-aos="fade-up" data-aos-anchor-placement="bottom-bottom">
+                            <h1 class="txt"><span style="font-weight: 400;">성심당</span>  패밀리 브랜드 </h1>
+                            </div>
+                       </div>
+                        <P>SUNGSIMDANG FAMILY BRAND</P>
+                    </div>
+                    <ul class="familymenu">
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/1.sungsimdang.png" alt="">
+                                <h4>성심당 본점</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/2.cake_bouquet.png" alt="">
+                                <h4>성심당 케익부띠끄</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/3.dcc.jpg" alt="">
+                                <h4>성심당 DCC점</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/4.lotte.png" alt="">
+                                <h4>성심당 롯데백화점 대전점</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/5.station.png" alt="">
+                                <h4>성심당 대전역점</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/6.old.png" alt="">
+                                <h4>성심당옛맛솜씨</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/7.culture.png" alt="">
+                                <h4>성심당문화원</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/8.terracekitchen.png" alt="">
+                                <h4>테라스키친</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/9.flyingfan.png" alt="">
+                                <h4>플라잉팬</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/10.uda.png" alt="">
+                                <h4>우동야</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/11.piatto.png" alt="">
+                                <h4>삐야또</h4>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="images/FAMILY_BRAND/12.oven.png" alt="oven">
+                                <h4>오븐스토리</h4>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </section>
+
+    </main>
+
+
+
+
+    <footer>
+        <div class="inner">
+            <div class="logo">
+                <a href="#">
+                    <img src="images/LOGO/top_logo.svg" alt="logo">
+                </a>
+            </div>
+            <div class="foottext">
+                <div class="left">
+                    <div class="textlink">
+                        <span><a href="#">이용약관</a></span>
+                        <span><a href="#" style="color: #dbab72;">개인정보처리방침</a></span>
+                    </div>
+                    <div>
+                        <p><span>로쏘 주식회사</span>
+                            <span>대표.임영진</span>
+                            <span>사업자등록번호. 305-81-48738</span>
+                            <span>주소. 대전광역시 중구 대종로 480번길 15</span>
+                        </p>
+
+                        <p>
+                            <span>Fax.(042)257-2984</span>
+                            <span>Tel. 1588-8069</span>
+                            <span>E-mail. bread@sungsimdang.co.kr</span>
+                        </p>
+
+                        <p>COPYRIGHT©SUNG SIM DANG Co.,Ltd. ALL RIGHT RESERVED.</p>
+                    </div>
+                </div>
+                <div class="right">
+                    <h1 style="color: #dbab72;">1588-8069</h1>
+                    <p>운영시간 - 09:00 ~ 17:00(점심시간 12:00 ~ 13:00) / 연중무휴</p>
+                    <p>■ 불편사항접수: cs@sungsimdang.co.kr</p>
+                    <p>*메일접수는 운영시간 외에도 가능하며 메일 회신은 접수 순서대로 진행됩니다.</p>
+                    <p>조속한 처리를 위해 노력하겠습니다.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init();
+    </script>
+
+      <a href="#" class="gotop"><span>
+        <img src="images/toggle.png" alt="">
+      </span></a>
+</body>
+
+</html>

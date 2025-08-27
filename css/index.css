@@ -1,0 +1,572 @@
+@charset "utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: 'MaruBuriBold';
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.eot);
+    src: url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.eot?#iefix) format("embedded-opentype"), url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff2) format("woff2"), url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.woff) format("woff"), url(https://hangeul.pstatic.net/hangeul_static/webfont/MaruBuri/MaruBuri-Bold.ttf) format("truetype");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: -0.09rem;
+}
+
+
+
+
+
+main {
+    margin-top: 120px;
+    font-family: "Noto Sans KR", sans-serif;
+}
+
+.inner {
+    width: 1200px; 
+    margin: 0 auto;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.text {
+    margin-bottom: 50px;
+}
+
+.text h1 {
+    font-size: 38px;
+}
+
+.text p {
+    font-size: 18px;
+    color: #4f2700;
+}
+
+
+header .logoback {
+    width: 100%;
+    height: 85px;
+    position: relative;
+    background-color: black;
+    color: white;
+}
+
+header .logoback .logo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+header .logo img {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+}
+
+header .logoback .shop {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: translate(0, -50%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 35px;
+
+}
+
+header .logoback .shop a {
+    font-family: "Noto Sans KR", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 0 20px;
+    margin: 0  5px;
+
+}
+
+header .logoback .shop a:nth-child(1) {
+    border-left: 0.1px solid #787878;
+    border-right: 0.1px solid #787878;
+}
+
+header .logoback .shop img {
+    margin-right: 7px;
+    transform: translate(0, 3px);
+    width:21px;
+}
+
+
+
+
+
+header .menu {
+    background-color: black;
+    border-top: 0.5px solid #eeeae130;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+    margin: 0 auto;
+    font-size: 15px;
+}
+
+header .menu > li {
+    
+    float: left;
+    width: 210px;
+    line-height: 50px;
+    text-align: center;
+    position: relative;
+    display: block;
+   
+}
+
+header .menu > li > a{
+    font-family: "Montserrat", sans-serif;
+        font-weight: 700;
+        font-size: 17px;
+        padding: 3px 0;
+        letter-spacing: -1px;
+}
+
+/* 밑에 줄나오는거 너무어렵 */
+header .menu > li > span {
+    width: 0px;
+    height: 4px;
+    background-color: #dbab72;
+    position: absolute;
+    left: 50%; top: 43px;
+    transform: translate(-50%, 0);
+    transition: 0.8s;
+
+}
+header .menu > li:hover span {
+    width: 90px;
+}
+
+header .menu> li ul {
+    line-height: 50px;
+    display: block;
+    text-align: center;
+}
+
+header .menu>li ul {
+    position: absolute;
+    width: 80%;
+    background-color: #ffffff;
+    color: black;
+    text-align: center;
+    left: 50%;
+    transform: translate(-50% ,-5px);
+    top: 100px;
+    visibility: hidden;
+    z-index: 99;
+}
+
+header .menu>li:hover {
+    color: #dbab72;
+    /* border-bottom: 2px solid #dbab72;
+    object-fit: cover; */
+}
+
+
+header .menu>li:hover ul {
+    opacity: 1;
+    top: 50px;
+    visibility: visible;
+}
+
+header .menu ul li:hover {
+    color: white;
+    background-color: #dbab72;
+}
+
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    transition: top 0.4s ease;
+}
+
+header.hide {
+    top: -130px; 
+    /* 전체 header 높이 */
+}
+
+
+
+
+
+.slideback img {
+    width: 100%;
+    height: 794.94px;
+    object-fit: cover;
+    letter-spacing: -1rem;
+}
+
+.slide {
+    width: 100%;
+    height: 810px;
+}
+
+.slide .swiper-slide {
+    height: 100%;
+}
+
+.slide .swiper-slide img {
+    height: 100%;
+    display: block;
+}
+
+.swiper-pagination-bullet {
+    margin: 0 7px !important;
+    width: 11px;
+    height: 11px;
+    background-color: #fff;
+    transform: translate(0, -30px);
+    /* margin: 0 7px !important; */
+}
+
+
+
+
+
+
+.daejeonculture {
+    padding: 70px 0;
+    background: url(../images/BANNER/background) no-repeat center/cover;
+}
+
+.daejeonculture .inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.daejeonculture .inner img {
+    width: 700px;
+    display: block;
+}
+
+
+.daejeonculture .dajeontext {
+   margin-left: 50px;
+   
+}
+.daejeonculture .dajeontext h2 span {
+    font-family: 'MaruBuriBold';
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: -5px;
+}
+
+.daejeonculture .dajeontext p {
+    margin-top: 25px;
+}
+
+
+
+
+
+.ryebread {
+    width: 100%;
+    height: 710px;
+    background: url(../images/BANNER/main_banner.jpg) no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-attachment: fixed;
+}
+
+.ryebread h1 {
+    font-family: 'MaruBuriBold';
+    font-size: 42px;
+    text-shadow: 4px 4px 3px #00000060;
+    font-weight: 300;
+}
+
+
+
+main .text >p{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+
+
+
+.signatureback {
+    background-color: #f8f0e5;
+    text-align: center;
+    padding: 130px 0 90px;
+}
+
+.signature {
+    width: 1400px;
+}
+
+.signature text {
+    margin-bottom: 50px;
+}
+
+.signature .swiper-wrapper h3 {
+    margin: 25px 0 10px;
+}
+
+.signature .swiper-wrapper p {
+    color: #434343;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.inner {
+    width: 1300px;
+    margin: 0 auto;
+}
+
+.signature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+.media {
+    text-align: center;
+    padding: 130px 0;
+}
+
+.media .txt{
+    overflow: hidden;
+}
+
+.media ul {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.media ul li {
+    display: block;
+    width: 400px;
+    height: 500px;
+}
+
+.media ul li h3 {
+    margin: 10px auto ;
+    font-size: 22px;
+}
+
+.media .imgdummy {
+    position: relative;
+    
+}
+
+.media .imgdummy::after {
+    content: '';
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: white;
+    opacity: 0;
+    visibility: hidden;
+    transition: all .5s;
+}
+
+.media li:hover .imgdummy::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+.media button {
+    width: 70px;
+    height: 20px;
+    border-radius: 20px;
+    border: 2px solid rgba(79, 39, 0, 0.2);
+    color: #4f2700;
+    float: right;
+    transform: translate(40px, -70px);
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.media button:hover {
+    border: none;
+    color: white;
+    background-color: #4f2700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.familybrand {
+    text-align: center;
+    background-color: hsl(35, 58%, 94%);
+    padding: 130px 0 150px;
+}
+
+.familymenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: center;
+    gap: 20px;
+    row-gap: 60px;
+}
+
+.familymenu li {
+    position: relative;
+       /* width: 300px;
+    height: 300px; */
+}
+
+.familymenu li a img {
+    width: 300px;
+    height: 300px;
+    display: block;
+}
+
+.familymenu li h4 {
+    color: white;
+    width: 100%;
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.texthidden{
+    overflow: hidden;
+}
+
+
+/* 
+
+.familybrand {
+    text-align: center;
+    background-color: hsl(35, 58%, 94%);
+    padding: 130px 0 150px;
+}
+
+.familymenu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: center;
+    gap: 5px;
+    row-gap: 60px;
+}
+
+.familymenu li {
+    position: relative;
+}
+
+.familymenu li a img {
+    width: 320px;
+    height: 320px;
+    display: block;
+}
+
+.familymenu li h4 {
+    color: white;
+    width: 100%;
+    padding: 5px;
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.texthidden{
+    overflow: hidden;
+} */
+
+
+
+
+
+footer {
+    background-color: #151515;
+     padding: 60px 0;
+    /* margin:0 auto; */
+}
+footer .logo img {
+    width: 100%;
+    max-width: 160px;
+    margin-bottom: 40px;
+}
+
+footer .foottext {
+    color: #888;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .foottext span {
+    padding-right: 20px;
+}
+
+
+footer .right {
+    text-align: right;
+}
+
+.gotop{
+    position: fixed;
+    right: 100px; bottom: 100px;
+    
+    display: none;
+}
+
+.gotop span{
+    position: absolute;
+    top: 17px; left: 15px;
+    width: 10px;
+    height: 10px;
+}
